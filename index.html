@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>태양계 시뮬레이션</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌞 태양계 시뮬레이션</h1>
+            <div class="controls">
+                <button id="pauseBtn">일시정지</button>
+                <button id="resetBtn">재시작</button>
+                <label for="speedSlider">속도: <span id="speedValue">1x</span></label>
+                <input type="range" id="speedSlider" min="0.1" max="5" step="0.1" value="1">
+            </div>
+        </header>
+        
+        <div class="simulation-container">
+            <canvas id="solarSystem" width="1200" height="800"></canvas>
+            
+            <div class="info-panel">
+                <h3>행성 정보</h3>
+                <div id="planetInfo">
+                    <p>행성을 클릭하여 정보를 확인하세요</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="legend">
+            <h3>범례</h3>
+            <div class="legend-item">
+                <span class="legend-color" style="background: #FFD700;"></span>
+                <span>태양</span>
+            </div>
+            <div class="legend-item">
+                <span class="legend-color" style="background: #8C7853;"></span>
+                <span>수성</span>
+            </div>
+            <div class="legend-item">
+                <span class="legend-color" style="background: #E6BE8A;"></span>
+                <span>금성</span>
+            </div>
+            <div class="legend-item">
+                <span class="legend-color" style="background: #4B6CB7;"></span>
+                <span>지구</span>
+            </div>
+            <div class="legend-item">
+                <span class="legend-color" style="background: #C1440E;"></span>
+                <span>화성</span>
+            </div>
+            <div class="legend-item">
+                <span class="legend-color" style="background: #D8CA9D;"></span>
+                <span>목성</span>
+            </div>
+            <div class="legend-item">
+                <span class="legend-color" style="background: #FAD5A5;"></span>
+                <span>토성</span>
+            </div>
+            <div class="legend-item">
+                <span class="legend-color" style="background: #4FD0E7;"></span>
+                <span>천왕성</span>
+            </div>
+            <div class="legend-item">
+                <span class="legend-color" style="background: #4B70DD;"></span>
+                <span>해왕성</span>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html> 
